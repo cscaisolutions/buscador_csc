@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CSC AI Solutions</title>
+  <style>
+    :root{--accent:#0b74de;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
+    body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,var(--accent),#0366a6);color:#fff;padding:28px 20px}
+    .container{max-width:1000px;margin:24px auto;padding:0 20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:8px;background:#fff;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{margin-left:auto}
+    nav a{color:#e6f2ff;margin-left:16px;text-decoration:none;font-weight:600}
+    .hero{display:flex;gap:24px;align-items:center;padding:36px 0}
+    .hero h1{margin:0;font-size:28px}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+    .service h3{margin:0 0 8px 0}
+    footer{padding:20px 0;color:var(--muted);text-align:center;margin-top:28px}
+    .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+    @media (max-width:640px){.hero{flex-direction:column;align-items:flex-start}.brand{width:100%}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">CSC</div>
+        <div>
+          <div style="font-weight:700">CSC AI Solutions</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.9)">Soluciones de IA para tu negocio</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div style="flex:1">
+        <h1>Impulsamos decisiones con Inteligencia Artificial</h1>
+        <p style="color:var(--muted);margin-top:8px">Modelos a medida, integración y consultoría para transformar datos en valor.</p>
+        <p style="margin-top:16px"><a class="btn" href="#contacto">Solicitar demo</a></p>
+      </div>
+      <div style="width:320px">
+        <div class="card">
+          <strong>Contacto rápido</strong>
+          <p style="color:var(--muted);margin:8px 0 0 0">Correo: contacto@csc-ai.com<br/>Tel: +52 33 1234 5678</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="card" style="margin-top:18px">
+      <h2>Servicios</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="service">
+          <h3>Modelos a medida</h3>
+          <p style="color:var(--muted)">Entrenamiento y despliegue de modelos para predicción y clasificación.</p>
+        </div>
+        <div class="service">
+          <h3>Integración de datos</h3>
+          <p style="color:var(--muted)">Pipelines, limpieza y conexión con tus sistemas existentes.</p>
+        </div>
+        <div class="service">
+          <h3>Consultoría</h3>
+          <p style="color:var(--muted)">Estrategia de IA, evaluación de madurez y roadmap tecnológico.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" style="margin-top:18px">
+      <div class="card">
+        <h2>Sobre CSC AI Solutions</h2>
+        <p style="color:var(--muted)">Somos un equipo de ingenieros y científicos de datos con experiencia en proyectos industriales y comerciales. Nos enfocamos en soluciones prácticas, escalables y seguras.</p>
+      </div>
+    </section>
+
+    <section id="contacto" style="margin-top:18px">
+      <div class="card">
+        <h2>Contacto</h2>
+        <form action="#" style="display:grid;gap:10px;margin-top:8px">
+          <input type="text" name="nombre" placeholder="Nombre" style="padding:10px;border-radius:8px;border:1px solid #e6eef8" />
+          <input type="email" name="email" placeholder="Correo" style="padding:10px;border-radius:8px;border:1px solid #e6eef8" />
+          <textarea name="mensaje" rows="4" placeholder="Mensaje" style="padding:10px;border-radius:8px;border:1px solid #e6eef8"></textarea>
+          <button class="btn" type="submit" style="border:none;cursor:pointer">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <strong>CSC AI Solutions</strong> — Todos los derechos reservados
+    </footer>
+  </main>
+</body>
+</html>
